@@ -1,0 +1,65 @@
+// escape.fgd - Custom entities for the "escape" Quake demo
+
+@SolidClass color(128 200 255) = trigger_dialogue : "Sequential Dialogue Trigger"
+[
+    spawnflags(flags) =
+    [
+        1 : "Repeatable (don't remove after playing)" : 0
+    ]
+    message(string)  : "Line 1" : "" : "First line of dialogue shown at the top of the screen"
+    message2(string) : "Line 2" : "" : "Second line of dialogue (optional)"
+    message3(string) : "Line 3" : "" : "Third line of dialogue (optional)"
+    wait(string)     : "Delay Between Lines" : "3.5" : "Seconds each line stays up before the next one"
+    noise(string)    : "Sound File" : "" : "Path to a .wav sound to play on start (e.g. misc/talk.wav)"
+    target(target_destination) : "Target After Dialogue" : "" : "Triggers this entity once the final line finishes"
+    targetname(target_source)  : "Name"
+]
+
+@PointClass base(Angles) size(-16 -16 -24, 16 16 24) color(255 180 64) = scripted_sequence : "Scripted Actor Sequence"
+[
+    spawnflags(flags) =
+    [
+        4 : "Start On Spawn" : 0
+        8 : "No Damage During Sequence" : 0
+    ]
+
+    targetname(target_source)        : "Name"
+    target(target_destination)      : "Target On Finish"
+    m_iszEntity(string)             : "Target Actor" : "" : "targetname or classname of the actor to control"
+    m_fMoveTo(choices)              : "Move To Mode" : 0 =
+    [
+        0 : "Play in place (snap/skip move)"
+        2 : "Walk to sequence origin"
+        4 : "Teleport to sequence origin"
+    ]
+    m_iszNextScript(target_destination) : "Next Scripted Sequence"
+
+    seq_sound(string)               : "Sequence Sound" : "" : "Voice/SFX file played during play frames"
+    seq_sound_frame(integer)        : "Sound Frame Offset" : 0 : "Frame offset from seq_play_start"
+
+    seq_action(choices)             : "Sequence Action" : "none" =
+    [
+        "none"           : "None"
+        "hitscan"        : "Hitscan shot"
+        "fire_rifle"     : "Fire rifle (hitscan alias)"
+        "ai_missile"     : "Actor missile attack"
+        "release_combat" : "Release actor into combat"
+    ]
+    seq_action_frame(integer)       : "Action Frame Offset" : 0 : "Frame offset from seq_play_start"
+    seq_target(string)              : "Aim / Combat Target" : "" : "targetname, 'player', or blank for facing"
+    seq_damage(integer)             : "Action Damage" : 12 : "Damage for hitscan action (default 12)"
+    seq_spread(integer)             : "Action Spread" : 12 : "Aim jitter in map units"
+
+    seq_idle_start(integer)         : "Idle Start Frame" : -1
+    seq_idle_end(integer)           : "Idle End Frame" : -1
+    seq_idle_fps(integer)           : "Idle FPS" : 10
+
+    seq_play_start(integer)         : "Play Start Frame" : -1
+    seq_play_end(integer)           : "Play End Frame" : -1
+    seq_play_fps(integer)           : "Play FPS" : 10
+
+    seq_post_start(integer)         : "Post Start Frame" : -1
+    seq_post_end(integer)           : "Post End Frame" : -1
+    seq_post_fps(integer)           : "Post FPS" : 10
+    seq_post_time(string)           : "Post Duration (sec)" : "0" : "0 loops indefinitely unless released"
+]

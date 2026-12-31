@@ -1,0 +1,44 @@
+progs.dat                                           // Output File
+
+server/quake/defs.qc                                // Definitions
+server/quake/subs.qc                                // SUB Functions
+server/quake/internal.qc                            // Internal Entity Management
+server/quake/ambient.qc                             // Ambients
+server/quake/lights.qc                              // Light Entities
+server/quake/chasecam.qc                            // Chasecam/Thirdperson view
+server/quake/main.qc                                // Main subroutines
+server/quake/damage.qc                              // Damage Releated Stuff
+server/quake/weapons.qc                             // Weaponry
+server/quake/items.qc                               // Pickups
+server/quake/powerups.qc                            // Powerup timers
+server/quake/impulses.qc                            // Impulses
+shared/lean.qc
+server/quake/player.qc                              // Player Animations
+server/quake/movement.qc                            // Player Movement
+server/quake/ai.qc                                  // AI
+server/custom/sequences.qc                          // Scripted Sequences
+server/quake/fight.qc                               // Monster attack checks
+server/quake/monster_army.qc                        // npc
+server/quake/monster_dog.qc                         // Rottweiler
+server/quake/monster_knight.qc                      // Knight
+server/quake/monster_hknight.qc                     // Hell knight
+server/quake/monster_ogre.qc                        // Ogre
+server/quake/monster_wizard.qc                      // Scrag
+server/quake/monster_zombie.qc                      // Zombie
+server/quake/monster_demon.qc                       // Fiend
+server/quake/monster_shambler.qc                    // Shambler
+server/quake/monster_enforcer.qc                    // Enforcer
+server/quake/monster_fish.qc                        // Rotfish
+server/quake/monster_shalrath.qc                    // Vore
+server/quake/monster_tarbaby.qc                     // Spawn
+server/quake/finale.qc                              // Episode bosses and endings
+server/quake/client.qc                              // Client subroutines
+server/quake/rules.qc                               // Spawn points, level parms, obituaries, intermission
+server/quake/misc.qc                                // Misc Entities
+server/quake/doors.qc                               // Doors and secret doors
+server/quake/plats.qc                               // Plats Entities
+server/quake/triggers.qc                            // Triggers
+server/custom/subtitles_sv.qc                       // Server -> CSQC subtitle bridge
+server/custom/dialogue.qc                           // Storytelling
+server/quake/world.qc                               // Markers, traps and props
+server/quake/dummys.qc                              // Null spawn functions

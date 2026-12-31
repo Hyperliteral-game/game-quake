@@ -1,0 +1,75 @@
+default
+{
+	castShadows 1
+	receiveShadows 1
+	sampleSize 16
+	ambientColor ( 0.000000 0.000000 0.000000 )
+	longestCurve 0.000000
+}
+
+0 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/NULL
+	lightmapAxis ( -1.000000 -0.000000 -0.000000 )
+}
+
+1 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/NULL
+	lightmapAxis ( -0.000000 -1.000000 -0.000000 )
+}
+
+2 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/NULL
+	lightmapAxis ( 0.000000 1.000000 0.000000 )
+}
+
+3 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/NULL
+	lightmapAxis ( -0.000000 -0.000000 -1.000000 )
+}
+
+4 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/NULL
+	lightmapAxis ( 0.000000 0.000000 1.000000 )
+}
+
+5 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( -1.000000 -0.000000 -0.000000 )
+}
+
+6 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( 1.000000 0.000000 0.000000 )
+}
+
+7 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( 0.000000 1.000000 0.000000 )
+}
+
+8 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( -0.000000 -1.000000 -0.000000 )
+}
+
+9 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( -0.000000 -0.000000 -1.000000 )
+}
+
+10 // ESurfaceType::Face V: 4 I: 6 planar
+{
+	shader textures/CONCHARS
+	lightmapAxis ( 0.000000 0.000000 1.000000 )
+}
+

@@ -1,0 +1,141 @@
+//basic ragdoll info for model progs/ogre.iqm
+//generated with: skel_generateragdoll progs/ogre.iqm
+//this file will need editing by hand
+//use the flush command to reload this file
+
+//bones are as follows:
+//0 spine
+//	5 pelvis.L
+//	6 pelvis.R
+//	7 thigh.L
+//		14 thigh.L.001
+//			19 shin.L
+//				23 shin.L.001
+//					27 foot.L
+//						31 toe.L
+//	8 thigh.R
+//		15 thigh.R.001
+//			20 shin.R
+//				24 shin.R.001
+//					28 foot.R
+//						32 toe.R
+//1 spine.001
+//2 spine.002
+//3 spine.003
+//	9 shoulder.L
+//		16 upper_arm.L
+//			21 upper_arm.L.001
+//				25 forearm.L
+//					29 forearm.L.001
+//						33 hand.L
+//	10 shoulder.R
+//		17 upper_arm.R
+//			22 upper_arm.R.001
+//				26 forearm.R
+//					30 forearm.R.001
+//						34 hand.R
+//							35 Bone
+//								36 Bone.001
+//	11 breast.L
+//	12 breast.R
+//4 spine.004
+//	13 spine.005
+//		18 spine.006
+
+//frames are as follows:
+//0 rigAction (147 frames) (6.125000 secs)//1 stand (9 frames) (0.900000 secs) (loop)//2 walk (16 frames) (1.600000 secs) (loop)//3 run (8 frames) (0.800000 secs) (loop)//4 swing (14 frames) (1.400000 secs)//5 smash (14 frames) (1.400000 secs)//6 shoot (6 frames) (0.600000 secs)//7 pain (5 frames) (0.500000 secs)//8 painb (3 frames) (0.300000 secs)//9 painc (6 frames) (0.600000 secs)//10 paind (16 frames) (1.600000 secs)//11 paine (15 frames) (1.500000 secs)//12 death (14 frames) (1.400000 secs)//13 bdeath (10 frames) (1.000000 secs)
+//reference pose that offsets are defined in terms of
+refpose skin
+
+//skins are as follows:
+//0 0
+updatebody default
+	shape box	//one of box, sphere, cylinder, capsule
+	dimensions 8 8 8
+	draw 1		//1 for visualising debug, 0 for release
+	animate 1	//0 will always be limp
+
+//body "b_spine" "spine"
+//body "b_spine.001" "spine.001"
+//body "b_spine.002" "spine.002"
+//body "b_spine.003" "spine.003"
+//body "b_spine.004" "spine.004"
+//body "b_pelvis.L" "pelvis.L"
+//body "b_pelvis.R" "pelvis.R"
+//body "b_thigh.L" "thigh.L"
+//body "b_thigh.R" "thigh.R"
+//body "b_shoulder.L" "shoulder.L"
+//body "b_shoulder.R" "shoulder.R"
+//body "b_breast.L" "breast.L"
+//body "b_breast.R" "breast.R"
+//body "b_spine.005" "spine.005"
+//body "b_thigh.L.001" "thigh.L.001"
+//body "b_thigh.R.001" "thigh.R.001"
+//body "b_upper_arm.L" "upper_arm.L"
+//body "b_upper_arm.R" "upper_arm.R"
+//body "b_spine.006" "spine.006"
+//body "b_shin.L" "shin.L"
+//body "b_shin.R" "shin.R"
+//body "b_upper_arm.L.001" "upper_arm.L.001"
+//body "b_upper_arm.R.001" "upper_arm.R.001"
+//body "b_shin.L.001" "shin.L.001"
+//body "b_shin.R.001" "shin.R.001"
+//body "b_forearm.L" "forearm.L"
+//body "b_forearm.R" "forearm.R"
+//body "b_foot.L" "foot.L"
+//body "b_foot.R" "foot.R"
+//body "b_forearm.L.001" "forearm.L.001"
+//body "b_forearm.R.001" "forearm.R.001"
+//body "b_toe.L" "toe.L"
+//body "b_toe.R" "toe.R"
+//body "b_hand.L" "hand.L"
+//body "b_hand.R" "hand.R"
+//body "b_Bone" "Bone"
+//body "b_Bone.001" "Bone.001"
+
+updatejoint default
+	type hinge	//one of fixed, point, hinge, slider, universal, hinge2
+	//histop 1
+	//lostop -1
+	//histop2 1
+	//lostop2 -1
+	//erp
+	//erp2
+	//cfm
+	//cfm2
+	//fmax
+	//fmax2
+
+//joint j_pelvis.L b_spine b_pelvis.L
+//joint j_pelvis.R b_spine b_pelvis.R
+//joint j_thigh.L b_spine b_thigh.L
+//joint j_thigh.R b_spine b_thigh.R
+//joint j_shoulder.L b_spine.003 b_shoulder.L
+//joint j_shoulder.R b_spine.003 b_shoulder.R
+//joint j_breast.L b_spine.003 b_breast.L
+//joint j_breast.R b_spine.003 b_breast.R
+//joint j_spine.005 b_spine.004 b_spine.005
+//joint j_thigh.L.001 b_thigh.L b_thigh.L.001
+//joint j_thigh.R.001 b_thigh.R b_thigh.R.001
+//joint j_upper_arm.L b_shoulder.L b_upper_arm.L
+//joint j_upper_arm.R b_shoulder.R b_upper_arm.R
+//joint j_spine.006 b_spine.005 b_spine.006
+//joint j_shin.L b_thigh.L.001 b_shin.L
+//joint j_shin.R b_thigh.R.001 b_shin.R
+//joint j_upper_arm.L.001 b_upper_arm.L b_upper_arm.L.001
+//joint j_upper_arm.R.001 b_upper_arm.R b_upper_arm.R.001
+//joint j_shin.L.001 b_shin.L b_shin.L.001
+//joint j_shin.R.001 b_shin.R b_shin.R.001
+//joint j_forearm.L b_upper_arm.L.001 b_forearm.L
+//joint j_forearm.R b_upper_arm.R.001 b_forearm.R
+//joint j_foot.L b_shin.L.001 b_foot.L
+//joint j_foot.R b_shin.R.001 b_foot.R
+//joint j_forearm.L.001 b_forearm.L b_forearm.L.001
+//joint j_forearm.R.001 b_forearm.R b_forearm.R.001
+//joint j_toe.L b_foot.L b_toe.L
+//joint j_toe.R b_foot.R b_toe.R
+//joint j_hand.L b_forearm.L.001 b_hand.L
+//joint j_hand.R b_forearm.R.001 b_hand.R
+//joint j_Bone b_hand.R b_Bone
+//joint j_Bone.001 b_Bone b_Bone.001
+

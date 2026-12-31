@@ -1,0 +1,6 @@
+csprogs.dat
+client/quake/sysdefs.qc
+shared/lean.qc
+client/custom/cs.qc
+client/custom/subtitles_cl.qc
+client/custom/hud.qc
